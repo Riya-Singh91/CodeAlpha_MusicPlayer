@@ -1,0 +1,52 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  background: linear-gradient(135deg, #1d2671, #c33764);
+  color: white;
+}
+
+.dark {
+  background: #111;
+  color: white;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.playlist {
+  width: 220px;
+  margin: 10px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.playlist div {
+  padding: 10px;
+  cursor: pointer;
+}
+
+.playlist div:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+.active {
+  background: #ff9800;
+}
+
+.player {
+  padding: 20px;
+}
+
+.controls button {
+  padding: 10px;
+  margin: 5px;
+  font-size: 18px;
+}
+
+input[type="range"] {
+  width: 250px;
+}
